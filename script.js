@@ -61,7 +61,7 @@ if(darkSample){darkSample.src="https://res.cloudinary.com/dsstn0i8a/image/upload
 const lightSample=document.querySelector(".logo-showcase-dark img");
 if(lightSample){lightSample.src=vectorLogo;lightSample.removeAttribute("data-logo-fallback");}
 const favicon=document.querySelector('link[rel="icon"]');
-if(favicon){favicon.href=vectorLogo;favicon.type="image/svg+xml";}
+if(favicon){favicon.href="/assets/sudi-icon.png";favicon.type="image/png";}
 document.querySelectorAll("[data-logo-fallback]").forEach(img=>img.addEventListener("error",()=>{if(img.dataset.fallbackUsed)return;img.dataset.fallbackUsed="1";img.src=img.dataset.logoFallback;img.classList.add("logo-fallback")},{once:true}));
 document.querySelectorAll("img").forEach(img=>{if(!img.hasAttribute("alt"))img.setAttribute("alt","")});
 })();
